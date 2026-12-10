@@ -1,0 +1,13 @@
+# ملفات سرية وحساسة لا تُرفع أبدًا
+.env
+.env.*
+*.pem
+*.key
+id_*
+
+# ملفات مؤقتة
+node_modules/
+.next/
+.DS_Store
+Thumbs.db
+desktop.ini
